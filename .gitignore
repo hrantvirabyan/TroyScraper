@@ -1,0 +1,6 @@
+venv/
+chrome_profile/
+screenshots/
+__pycache__/
+*.pyc
+instagram_reels_data.csv
